@@ -1,0 +1,27 @@
+.select-option {
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #374151;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.select-option:hover {
+  background-color: #e6e6e6;
+}
+
+.select-option.disabled {
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.select-option.disabled:hover {
+  background-color: transparent;
+}
+
+.select-option.selected {
+  background-color: #d6e9ff;
+  color: var(--primary, #1677ff);
+  font-weight: 500;
+}

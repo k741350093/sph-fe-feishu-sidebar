@@ -1,0 +1,68 @@
+:root {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Helvetica Neue", Tahoma, "PingFang SC", "Microsoft YaHei", Arial, "Hiragino Sans GB", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 14px;
+  color: #1f2329;
+  background: var(--page-background);
+  --page-background: #f6f7f9;
+  --card-background: #fff;
+  --page-padding: 12px;
+  --section-gap: 16px;
+  --control-gap: 12px;
+  --radius: 4px;
+  --radius-card: 8px;
+  font-synthesis: none;
+  --primary: #1677ff;
+  --primary-color: #1677ff;
+  --primary-hover: #4096ff;
+  --secondary: #eef0f3;
+  --secondary-hover: #e0e4ea;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 280px;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+svg {
+  flex-shrink: 0;
+}
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+}
+.compact {
+  gap: 12px;
+}
+.description {
+  color: #646a73;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.align-start {
+  align-self: flex-start;
+}
